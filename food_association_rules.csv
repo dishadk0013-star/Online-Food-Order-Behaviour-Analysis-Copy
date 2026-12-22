@@ -1,0 +1,9 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'BBQ Pulled Pork Sandwich'}),frozenset({'Dragon Roll'}),0.020787746170678335,0.16033755274261602,1.2968895859004517
+frozenset({'Dragon Roll'}),frozenset({'BBQ Pulled Pork Sandwich'}),0.020787746170678335,0.16814159292035397,1.2968895859004514
+frozenset({'Butter Chicken'}),frozenset({'Chicken Tenders Basket'}),0.020787746170678335,0.16033755274261602,1.247221474100009
+frozenset({'Chicken Tenders Basket'}),frozenset({'Butter Chicken'}),0.020787746170678335,0.16170212765957445,1.2472214741000087
+frozenset({'Chicken Burrito Bowl'}),frozenset({'Pad Thai'}),0.020787746170678335,0.15573770491803277,1.0865974220998622
+frozenset({'Pad Thai'}),frozenset({'Chicken Burrito Bowl'}),0.020787746170678335,0.1450381679389313,1.0865974220998622
+frozenset({'Lamb Vindaloo'}),frozenset({'Green Curry'}),0.02024070021881838,0.14682539682539683,1.0778988971760057
+frozenset({'Green Curry'}),frozenset({'Lamb Vindaloo'}),0.02024070021881838,0.14859437751004015,1.0778988971760055

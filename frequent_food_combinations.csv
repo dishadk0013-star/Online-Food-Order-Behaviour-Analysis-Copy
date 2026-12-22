@@ -1,0 +1,25 @@
+support,itemsets
+0.14332603938730853,frozenset({'Pad Thai'})
+0.13785557986870897,frozenset({'Lamb Vindaloo'})
+0.1362144420131291,frozenset({'Green Curry'})
+0.1351203501094092,frozenset({'Pho Bo'})
+0.13347921225382933,frozenset({'Chicken Burrito Bowl'})
+0.12964989059080964,frozenset({'BBQ Pulled Pork Sandwich'})
+0.12964989059080964,frozenset({'Butter Chicken'})
+0.12855579868708972,frozenset({'Caesar Salad'})
+0.12855579868708972,frozenset({'Chicken Tenders Basket'})
+0.12363238512035012,frozenset({'Dragon Roll'})
+0.12308533916849015,frozenset({'Kung Pao Chicken'})
+0.12308533916849015,"frozenset({""General Tso's Chicken""})"
+0.12253829321663019,frozenset({'10-Piece Wings'})
+0.12144420131291028,frozenset({'Acai Bowl'})
+0.11761487964989059,frozenset({'Classic Cheeseburger'})
+0.11652078774617068,frozenset({'Margherita Pizza'})
+0.11487964989059081,frozenset({'Brisket Plate'})
+0.11433260393873085,frozenset({'Salmon Roll Combo'})
+0.11269146608315099,frozenset({'Fish Tacos'})
+0.11105032822757112,frozenset({'Pepperoni Pizza Large'})
+0.020787746170678335,"frozenset({'Dragon Roll', 'BBQ Pulled Pork Sandwich'})"
+0.020787746170678335,"frozenset({'Butter Chicken', 'Chicken Tenders Basket'})"
+0.020787746170678335,"frozenset({'Chicken Burrito Bowl', 'Pad Thai'})"
+0.02024070021881838,"frozenset({'Green Curry', 'Lamb Vindaloo'})"
